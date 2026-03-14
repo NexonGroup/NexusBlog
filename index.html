@@ -7,17 +7,19 @@
     <style>
         body {
             margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f5f5f5;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: #0d0d0d;
+            color: #e0e0e0;
         }
 
         /* NAVBAR */
         nav {
-            background-color: #222;
-            padding: 10px 20px;
+            background-color: #000;
+            padding: 15px 25px;
             position: sticky;
             top: 0;
             z-index: 10;
+            box-shadow: 0 0 10px rgba(128, 0, 255, 0.3);
         }
 
         nav ul {
@@ -25,61 +27,73 @@
             margin: 0;
             padding: 0;
             display: flex;
-            gap: 20px;
+            gap: 25px;
         }
 
         nav ul li a {
-            color: white;
+            color: #c28cff;
             text-decoration: none;
-            padding: 8px 12px;
+            padding: 10px 15px;
+            font-size: 18px;
             transition: 0.3s;
+            border-radius: 6px;
         }
 
         nav ul li a:hover {
-            background-color: #555;
-            border-radius: 5px;
+            background-color: #8000ff;
+            color: white;
+            box-shadow: 0 0 12px #8000ff;
         }
 
         /* HERO */
         .hero {
-            background: linear-gradient(to bottom right, #333, #555);
-            color: white;
-            padding: 80px 20px;
+            background: linear-gradient(135deg, #1a1a1a, #2b0040);
+            padding: 100px 20px;
             text-align: center;
+            color: white;
         }
 
         .hero h1 {
-            font-size: 48px;
+            font-size: 60px;
             margin-bottom: 10px;
+            text-shadow: 0 0 15px #8000ff;
         }
 
         .hero p {
-            font-size: 20px;
+            font-size: 22px;
             opacity: 0.9;
         }
 
         /* SEZIONI */
         .section {
-            padding: 40px 20px;
+            padding: 50px 20px;
             max-width: 900px;
             margin: auto;
         }
 
         .section h2 {
-            margin-bottom: 15px;
-            color: #222;
+            margin-bottom: 20px;
+            color: #c28cff;
+            text-shadow: 0 0 10px #8000ff;
         }
 
         .card {
-            background: white;
-            padding: 20px;
-            border-radius: 8px;
-            margin-bottom: 15px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            background: #1a1a1a;
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #2b0040;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            box-shadow: 0 0 15px #8000ff;
+            transform: translateY(-3px);
         }
 
         .card h3 {
             margin-top: 0;
+            color: #d8b4ff;
         }
     </style>
 
@@ -98,14 +112,15 @@
     <!-- HERO -->
     <div class="hero">
         <h1>NexusBlog</h1>
-        <p>Il mio spazio personale dove condivido idee, progetti e pensieri.</p>
+        <p>Benvenuto nel mio spazio digitale. Minimal, moderno e sempre in evoluzione.</p>
     </div>
 
     <!-- CHI SONO -->
     <div class="section">
         <h2>Chi sono</h2>
         <div class="card">
-            <p>Ciao! Sono Semir e questo è NexusBlog, il mio primo sito web. Qui voglio sperimentare, imparare e condividere quello che mi appassiona. Il sito crescerà nel tempo, quindi torna a visitarlo per vedere le novità.</p>
+            <p>Sono Semir, e NexusBlog è il mio progetto personale.  
+            Qui condivido idee, esperimenti, pensieri e tutto ciò che imparo mentre costruisco il mio mondo digitale.</p>
         </div>
     </div>
 
@@ -114,28 +129,28 @@
         <h2>Ultimi articoli</h2>
 
         <div class="card">
-            <h3>Come ho iniziato a creare NexusBlog</h3>
-            <p>Un piccolo racconto su come ho iniziato a programmare in HTML e CSS.</p>
+            <h3>Come ho creato NexusBlog</h3>
+            <p>Un viaggio tra HTML, CSS e tanta voglia di imparare.</p>
         </div>
 
         <div class="card">
-            <h3>Le idee per il futuro del blog</h3>
-            <p>Una lista di cose che vorrei aggiungere man mano che imparo.</p>
+            <h3>Prossimi aggiornamenti</h3>
+            <p>Una lista di idee che voglio implementare presto.</p>
         </div>
     </div>
 
     <!-- PROGETTI -->
     <div class="section">
-        <h2>I miei progetti</h2>
+        <h2>Progetti</h2>
 
         <div class="card">
             <h3>Progetto 1</h3>
-            <p>Sto lavorando a un piccolo progetto personale per migliorare le mie abilità.</p>
+            <p>Sto lavorando a un'interfaccia interattiva per il blog.</p>
         </div>
 
         <div class="card">
             <h3>Progetto 2</h3>
-            <p>Un’idea che voglio sviluppare in futuro, magari con JavaScript.</p>
+            <p>Un futuro sistema di articoli dinamici con JavaScript.</p>
         </div>
     </div>
 
