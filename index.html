@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>NexusBlog</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #222;
+            padding: 10px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 12px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #555;
+            border-radius: 5px;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(to bottom right, #333, #555);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+
+        /* SEZIONI */
+        .section {
+            padding: 40px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        .section h2 {
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            margin-top: 0;
+        }
+    </style>
+
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="social.html">Social</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <div class="hero">
+        <h1>NexusBlog</h1>
+        <p>Il mio spazio personale dove condivido idee, progetti e pensieri.</p>
+    </div>
+
+    <!-- CHI SONO -->
+    <div class="section">
+        <h2>Chi sono</h2>
+        <div class="card">
+            <p>Ciao! Sono Semir e questo è NexusBlog, il mio primo sito web. Qui voglio sperimentare, imparare e condividere quello che mi appassiona. Il sito crescerà nel tempo, quindi torna a visitarlo per vedere le novità.</p>
+        </div>
+    </div>
+
+    <!-- ULTIMI ARTICOLI -->
+    <div class="section">
+        <h2>Ultimi articoli</h2>
+
+        <div class="card">
+            <h3>Come ho iniziato a creare NexusBlog</h3>
+            <p>Un piccolo racconto su come ho iniziato a programmare in HTML e CSS.</p>
+        </div>
+
+        <div class="card">
+            <h3>Le idee per il futuro del blog</h3>
+            <p>Una lista di cose che vorrei aggiungere man mano che imparo.</p>
+        </div>
+    </div>
+
+    <!-- PROGETTI -->
+    <div class="section">
+        <h2>I miei progetti</h2>
+
+        <div class="card">
+            <h3>Progetto 1</h3>
+            <p>Sto lavorando a un piccolo progetto personale per migliorare le mie abilità.</p>
+        </div>
+
+        <div class="card">
+            <h3>Progetto 2</h3>
+            <p>Un’idea che voglio sviluppare in futuro, magari con JavaScript.</p>
+        </div>
+    </div>
+
+</body>
+</html>
